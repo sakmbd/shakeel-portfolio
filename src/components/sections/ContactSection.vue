@@ -4,7 +4,7 @@
       <SectionHeading
         eyebrow="Contact"
         title="Let's talk"
-        lede="Open to Senior Software Engineer opportunities, including relocation to Dubai, UAE."
+        lede="Open to Senior Software Engineer opportunities. Open to relocate."
         heading-id="contact-heading"
         center
       />

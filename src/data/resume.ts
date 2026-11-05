@@ -25,7 +25,7 @@ export const resume: ResumeData = {
     'Senior Software Engineer with 10+ years of experience building scalable web applications and enterprise solutions across e-commerce, healthcare, SEO platforms, and network automation.',
     'Strong expertise in Node.js, React.js, Vue.js, TypeScript, REST APIs, GraphQL, MongoDB, MySQL, and microservices, with experience in AWS and Redis and exposure to Docker, Kubernetes, and GCP.',
     'Experienced in full-stack development, API architecture, performance optimization, production troubleshooting, and Agile delivery.',
-    'Immediate joiner and open to relocation to Dubai, UAE.',
+    'Immediate joiner and open to relocate.',
   ],
 
   // The exact technologies named in summary[1] ("Strong expertise in ...").

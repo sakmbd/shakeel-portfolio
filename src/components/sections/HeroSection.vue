@@ -18,7 +18,7 @@
       <ul class="hero__facts">
         <li>10+ Years Experience</li>
         <li>Full-Stack Engineer</li>
-        <li>Open to Relocation</li>
+        <li>Open to Relocate</li>
       </ul>
 
       <div class="hero__bottom">
