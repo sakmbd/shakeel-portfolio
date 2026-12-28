@@ -33,7 +33,7 @@ export function useHomeSeoMeta() {
         '@type': 'Person',
         '@id': personId,
         name: resume.identity.name,
-        jobTitle: resume.experience[0]?.role ?? 'Senior Software Engineer',
+        jobTitle: resume.experience[0]?.role.split(' | ')[0] ?? 'Senior Software Engineer',
         description: resume.summary[0],
         url: canonicalUrl,
         image: profileImageUrl,

@@ -229,7 +229,7 @@ export const resume: ResumeData = {
   projects: [
     {
       slug: 'zimoka',
-      name: 'Zimoka',
+      name: 'Zimoka – Screenshot & Productivity Toolkit',
       tagline: 'All-in-One Browser Productivity Toolkit',
       highlights: [
         'Architected and published a privacy-first Manifest V3 Chrome Extension using Quasar Framework (BEX mode) and Vue 3 Composition API, and ported core editors and developer tools to a companion Quasar SSR web application.',
@@ -288,7 +288,7 @@ export const resume: ResumeData = {
   experience: [
     {
       employer: 'Encora Digital India Pvt Ltd',
-      role: 'Senior Software Engineer',
+      role: 'Senior Software Engineer | Full Stack',
       duration: 'Dec 2021 – Apr 2026',
       technologies: [
         'React.js',
@@ -321,7 +321,7 @@ export const resume: ResumeData = {
     },
     {
       employer: 'Lumen Technologies Ltd.',
-      role: 'Full Stack Developer',
+      role: 'Software Development Consultant I | Full Stack',
       duration: 'Apr 2020 – Dec 2021',
       technologies: ['Node.js', 'React.js', 'Itential Automation', 'MongoDB', 'Swagger API'],
       achievements: [
@@ -332,7 +332,7 @@ export const resume: ResumeData = {
     },
     {
       employer: 'Chetu India Pvt. Ltd.',
-      role: 'Full Stack Developer',
+      role: 'Sr. Software Engineer | Full Stack Developer',
       duration: 'Jul 2017 – Apr 2020',
       technologies: [
         'Node.js',
@@ -354,7 +354,7 @@ export const resume: ResumeData = {
     },
     {
       employer: 'NetCreativeMind Pvt. Ltd.',
-      role: 'Full Stack Developer',
+      role: 'PHP Developer',
       duration: 'Feb 2016 – Jan 2017',
       technologies: ['HTML', 'CSS', 'JavaScript', 'jQuery', 'Ajax', 'PHP', 'MySQL'],
       achievements: [
@@ -365,7 +365,7 @@ export const resume: ResumeData = {
     },
     {
       employer: 'Cyclonewebz Pvt. Ltd.',
-      role: 'Junior PHP Developer',
+      role: 'PHP Developer',
       duration: 'Feb 2015 – Feb 2016',
       technologies: ['HTML', 'CSS', 'JavaScript', 'jQuery', 'Ajax', 'PHP', 'MySQL'],
       achievements: [
