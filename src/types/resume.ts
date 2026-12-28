@@ -54,6 +54,17 @@ export interface FeaturedExperienceEntry {
   featured?: boolean;
 }
 
+export interface ProjectEntry {
+  slug: string;
+  name: string;
+  tagline: string;
+  highlights: string[];
+  technologies: string[];
+  // Empty when the project has no public link.
+  links: { label: string; url: string }[];
+  featured?: boolean;
+}
+
 export interface ResumeData {
   identity: Identity;
   summary: string[];
@@ -64,6 +75,8 @@ export interface ResumeData {
   skills: SkillGroup[];
   highlights: EngineeringHighlight[];
   featuredExperience: FeaturedExperienceEntry[];
+  projectsDuration: string;
+  projects: ProjectEntry[];
   experience: ExperienceEntry[];
   education: EducationEntry[];
 }

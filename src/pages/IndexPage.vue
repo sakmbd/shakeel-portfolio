@@ -3,6 +3,7 @@
     <HeroSection />
     <AboutSection />
     <SkillsSection />
+    <ProjectsSection />
     <EngineeringHighlightsSection />
     <FeaturedExperienceSection />
     <ExperienceTimelineSection />
@@ -15,6 +16,7 @@
 import HeroSection from '@/components/sections/HeroSection.vue';
 import AboutSection from '@/components/sections/AboutSection.vue';
 import SkillsSection from '@/components/sections/SkillsSection.vue';
+import ProjectsSection from '@/components/sections/ProjectsSection.vue';
 import EngineeringHighlightsSection from '@/components/sections/EngineeringHighlightsSection.vue';
 import FeaturedExperienceSection from '@/components/sections/FeaturedExperienceSection.vue';
 import ExperienceTimelineSection from '@/components/sections/ExperienceTimelineSection.vue';

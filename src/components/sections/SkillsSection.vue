@@ -81,6 +81,7 @@ function iconFor(category: string): string {
   if (key.includes('programming')) return 'code';
   if (key.includes('backend')) return 'dns';
   if (key.includes('frontend')) return 'desktop_windows';
+  if (key.includes('accessibility')) return 'accessibility_new';
   if (key.includes('state')) return 'settings';
   if (key.includes('database')) return 'storage';
   if (key.includes('cloud')) return 'cloud';

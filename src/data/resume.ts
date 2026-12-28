@@ -65,6 +65,19 @@ export const resume: ResumeData = {
       items: ['React.js', 'Next.js', 'Vue.js', 'Nuxt.js'],
     },
     {
+      category: 'Accessibility',
+      items: [
+        'ADA',
+        'WCAG',
+        'WAI-ARIA',
+        'Semantic HTML',
+        'Keyboard Accessibility',
+        'Screen Reader Compatibility',
+        'axe-core',
+        'PowerMapper',
+      ],
+    },
+    {
       category: 'State Management',
       items: ['Redux Toolkit', 'React Query', 'Pinia', 'Vuex', 'Context API', 'Custom Hooks'],
     },
@@ -96,6 +109,14 @@ export const resume: ResumeData = {
       category: 'AI & Emerging Technologies',
       items: ['LangChain', 'RAG', 'LLM Integration', 'Vector DB', 'Supabase'],
     },
+    {
+      category: 'AI-Assisted Development Tools',
+      items: ['Claude Code'],
+    },
+    {
+      category: 'Additional Backend Skills',
+      items: ['Python', 'FastAPI'],
+    },
   ],
 
   // Curated scannable facts — each derived from an achievement bullet below,
@@ -106,21 +127,21 @@ export const resume: ResumeData = {
       stat: '50K–100K+ SEO records processed',
       description:
         'Admin dashboard for city- and state-level SEO datasets, streamed to MongoDB via a Redis-backed backend pipeline.',
-      employer: 'Encora Inc.',
+      employer: 'Encora Digital India Pvt Ltd',
       icon: 'storage',
     },
     {
       stat: 'GCP Kubernetes deployments',
       description:
         'Shipped features to GCP Kubernetes and used Datadog logs for production monitoring and troubleshooting.',
-      employer: 'Encora Inc.',
+      employer: 'Encora Digital India Pvt Ltd',
       icon: 'cloud_done',
     },
     {
       stat: 'A/B testing via Salesforce',
       description:
         'Rendered layout and button variants from Salesforce control/variant data and tracked interactions back for analysis.',
-      employer: 'Encora Inc.',
+      employer: 'Encora Digital India Pvt Ltd',
       icon: 'science',
     },
     {
@@ -153,7 +174,7 @@ export const resume: ResumeData = {
       slug: 'localpages',
       title: 'Localpages',
       domain: 'SEO Platform · E-commerce',
-      employer: 'Encora Inc.',
+      employer: 'Encora Digital India Pvt Ltd',
       duration: 'Dec 2021 – Apr 2026',
       highlights: [
         'Spent 2+ years on Localpages, a Node.js, React, and MongoDB SEO platform that synchronized real product data from Salesforce, the core e-commerce platform, and multiple backend microservices to support fast search-engine-facing pages.',
@@ -203,9 +224,70 @@ export const resume: ResumeData = {
     },
   ],
 
+  projectsDuration: 'Apr 2026 – Present',
+
+  projects: [
+    {
+      slug: 'zimoka',
+      name: 'Zimoka',
+      tagline: 'All-in-One Browser Productivity Toolkit',
+      highlights: [
+        'Architected and published a privacy-first Manifest V3 Chrome Extension using Quasar Framework (BEX mode) and Vue 3 Composition API, and ported core editors and developer tools to a companion Quasar SSR web application.',
+        'Developed a comprehensive suite of extension utilities including Screenshot & Annotation, Screen/Audio Recording, Image Editor, Audio Editor, Video Editor, Diagramming Tool, Markdown Preview, JSON Viewer, Diff Checker, and Accessibility Checker, featuring local-first processing and browser-based data persistence.',
+        'Implemented automated WCAG 2.2 A/AA accessibility checks using axe-core, optimizing scan performance from 8.4 seconds to 1.5 seconds on an 8,000-element page, supported by unit, component, and end-to-end browser testing.',
+        'Shipped multiple product releases and developed a dedicated landing page, owning the end-to-end product lifecycle from architecture and UI/UX implementation to testing, optimization, and Chrome Web Store deployment.',
+      ],
+      technologies: [
+        'Vue 3',
+        'Quasar (BEX, SSR)',
+        'TypeScript',
+        'Manifest V3',
+        'axe-core',
+        'Vitest',
+      ],
+      links: [
+        {
+          label: 'Chrome Web Store',
+          url: 'https://chromewebstore.google.com/detail/jkehbmbghegdemomfhkcbdddpibnjppe',
+        },
+        { label: 'zimoka.com', url: 'https://zimoka.com/' },
+        { label: 'apps.zimoka.com', url: 'https://apps.zimoka.com/' },
+      ],
+      featured: true,
+    },
+    {
+      slug: 'b2b-ecommerce',
+      name: 'B2B E-Commerce Platform',
+      tagline: 'Full-stack wholesale commerce',
+      highlights: [
+        'Built and deployed a full-stack B2B wholesale e-commerce platform using Quasar Framework (Vue 3 Composition API) with Server-Side Rendering (SSR) to improve initial rendering and search engine crawlability.',
+        'Architected backend functionality using Supabase, PostgreSQL database functions, Supabase Edge Functions, Row Level Security (RLS), and custom APIs for secure data access and inquiry management.',
+        'Implemented B2B commerce workflows including category-based product filtering, Minimum Order Quantity (MOQ) management, Add to Quote / Request a Quote pipelines, and responsive multi-device interfaces.',
+        'Managed production deployment on a self-hosted Ubuntu VPS, leveraging Docker and Coolify for containerized application management, Caddy as a reverse proxy, and GitHub webhook-based CI/CD for automated builds and deployments; configured domain routing, HTTPS, and container networking.',
+      ],
+      technologies: ['Vue 3', 'Quasar SSR', 'Supabase', 'PostgreSQL', 'Docker', 'Coolify', 'Caddy'],
+      links: [],
+    },
+    {
+      slug: 'vue-rating-kit',
+      name: 'Vue Rating Kit',
+      tagline: 'Customizable Vue 3 Rating Component Library',
+      highlights: [
+        'Developed and published a reusable Vue 3 Composition API and Quasar-compatible rating component library on npm, featuring customizable icons, half-star and precision-based ratings, keyboard accessibility (ARIA), and TypeScript support.',
+        'Configured modular package bundling and tree-shaking, with comprehensive documentation to enable seamless integration into Vue 3 applications.',
+      ],
+      technologies: ['Vue 3', 'TypeScript', 'npm'],
+      links: [
+        { label: 'npm', url: 'https://www.npmjs.com/package/vue-rating-kit' },
+        { label: 'Documentation', url: 'https://sakmbd.github.io/vue-rating-kit/' },
+        { label: 'GitHub', url: 'https://github.com/sakmbd/vue-rating-kit' },
+      ],
+    },
+  ],
+
   experience: [
     {
-      employer: 'Encora Inc.',
+      employer: 'Encora Digital India Pvt Ltd',
       role: 'Senior Software Engineer',
       duration: 'Dec 2021 – Apr 2026',
       technologies: [
@@ -231,13 +313,15 @@ export const resume: ResumeData = {
         'Designed and maintained Swagger/OpenAPI documentation for Node.js APIs, standardizing endpoint references and improving onboarding and cross-team integration.',
         "Implemented an end-to-end API testing flow using Newman (Postman's CLI) as an npm package to automate API test execution before production releases.",
         'Implemented a geo-location feature for an eSIM and physical SIM e-commerce platform using React.js, allowing users to pin their exact location during checkout; added Vitest test coverage.',
+        'Worked on improving web accessibility across React.js and Vue.js applications, focusing on semantic HTML, ARIA attributes, keyboard navigation, focus management, and accessible UI components.',
+        'Utilized accessibility testing tools such as axe, SonarQube, and PowerMapper to identify accessibility issues and improve compliance across applications.',
         'Supported and maintained a Vue.js application running in Docker for 6 months, resolving defects and improving application stability.',
         'Participated in peer code reviews, client meetings, retrospectives, and sprint discussions across global Agile development teams.',
       ],
     },
     {
       employer: 'Lumen Technologies Ltd.',
-      role: 'Software Development Consultant I',
+      role: 'Full Stack Developer',
       duration: 'Apr 2020 – Dec 2021',
       technologies: ['Node.js', 'React.js', 'Itential Automation', 'MongoDB', 'Swagger API'],
       achievements: [
@@ -248,7 +332,7 @@ export const resume: ResumeData = {
     },
     {
       employer: 'Chetu India Pvt. Ltd.',
-      role: 'Sr. Software Engineer',
+      role: 'Full Stack Developer',
       duration: 'Jul 2017 – Apr 2020',
       technologies: [
         'Node.js',
@@ -270,7 +354,7 @@ export const resume: ResumeData = {
     },
     {
       employer: 'NetCreativeMind Pvt. Ltd.',
-      role: 'PHP Developer',
+      role: 'Full Stack Developer',
       duration: 'Feb 2016 – Jan 2017',
       technologies: ['HTML', 'CSS', 'JavaScript', 'jQuery', 'Ajax', 'PHP', 'MySQL'],
       achievements: [
@@ -281,7 +365,7 @@ export const resume: ResumeData = {
     },
     {
       employer: 'Cyclonewebz Pvt. Ltd.',
-      role: 'PHP Developer',
+      role: 'Junior PHP Developer',
       duration: 'Feb 2015 – Feb 2016',
       technologies: ['HTML', 'CSS', 'JavaScript', 'jQuery', 'Ajax', 'PHP', 'MySQL'],
       achievements: [
