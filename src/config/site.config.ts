@@ -34,5 +34,5 @@ export const siteConfig = {
   ogImageAlt: 'Shakeel Ahamed — Senior Software Engineer & Full Stack Developer',
 
   /** Canonical downloadable resume — pre-existing static asset, never generated. */
-  resumePdfPath: '/resume.pdf',
+  resumePdfPath: '/Shakeel_Ahamed_Resume.pdf',
 } as const;
